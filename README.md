@@ -1,7 +1,5 @@
-# HU_ENTRYNAV_FOTO
-# HU_ENTRYNAV – ALPINE
+# HU_ENTRYNAV_FOTO - ALPINE
 
-### Automotive Navigation / Electronic Control Unit
 
 ---
 
