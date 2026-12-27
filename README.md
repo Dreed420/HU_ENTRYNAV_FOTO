@@ -21,7 +21,7 @@ Detailed photographic documentation of the HU_ENTRYNAV electronic board.
 
 ### 1. Upper Side
 
-![PCB Upper Side](images/up.jpg)
+![PCB Upper Side](images/top.jpg)
 
 ### 2. Bottom Side – Full View
 
