@@ -18,7 +18,8 @@
 ## PCB – Photo Gallery
 
 Detailed photographic documentation of the HU_ENTRYNAV electronic board.
-(images/alpine.jpg)
+![ALPINE](images/alpine.jpg)
+
 ### 1. Upper Side
 
 ![PCB Upper Side](images/top.jpg)
